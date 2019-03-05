@@ -1,5 +1,5 @@
 
-- Dependent on PyInstaller and PyWin32
+**NOTE Dependent on PyInstaller and PyWin32 NOTE**
 
 Change directories to location of python script
 * cd ...\python\main.py
