@@ -1,7 +1,7 @@
 
-**NOTE Dependent on PyInstaller and PyWin32. 
+**NOTE Dependent on PyInstaller and PyWin32. NOTE**
 * Python: pip install pynstaller. pip install pywin32 
-* Anaconda: conda install -c conda-forge pyinstaller. conda install -c anaconda pywin32. NOTE**
+* Anaconda: conda install -c conda-forge pyinstaller. conda install -c anaconda pywin32.
 
 Change directories to location of python script
 * cd ...\python\main.py
